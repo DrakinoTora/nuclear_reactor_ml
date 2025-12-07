@@ -1,0 +1,7 @@
+*.docx
+*.doc
+UAS/
+UTS/
+slide/
+*.pdf
+.ipynb_checkpoints/
