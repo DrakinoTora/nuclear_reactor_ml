@@ -1,4 +1,0 @@
-https://www.kaggle.com/datasets/brsdincer/chernobyl-chemical-radiation-csv-country-data
-https://www.kaggle.com/datasets/marshuu/cancer-rate-before-and-after-chernobyl
-https://www.kaggle.com/datasets/mzohaibzeeshan/thyroid-cancer-risk-dataset
-
