@@ -1,4 +1,4 @@
-# AI-reactor-SCRAM
+# nuclear-reactor-ML
 
 A machine learning study of U.S. nuclear power reactor data. It combines reactor information, performance indicators, and SCRAM (unplanned reactor shutdown) event notifications, then trains Random Forest models to predict:
 
